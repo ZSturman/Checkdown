@@ -1,0 +1,30 @@
+Endurance run in a simulator (iPhone 17 Pro), 150 hands, started 2026-12-30T10:13:18Z
+10:14:18Z app memory 463 MB
+10:15:19Z app memory 389 MB
+10:16:19Z app memory 393 MB
+10:17:19Z app memory 379 MB
+10:18:19Z app memory 370 MB
+10:19:19Z app memory 338 MB
+10:20:19Z app memory 335 MB
+10:21:19Z app memory 324 MB
+10:22:19Z app memory 301 MB
+10:23:19Z app memory 285 MB
+10:24:19Z app memory 314 MB
+10:25:19Z app memory 289 MB
+10:26:19Z app memory 303 MB
+10:27:19Z app memory 301 MB
+10:28:19Z app memory 270 MB
+10:29:19Z app memory 275 MB
+10:30:19Z app memory 275 MB
+10:31:19Z app memory 277 MB
+10:32:19Z app memory 274 MB
+10:33:19Z app memory 272 MB
+10:34:19Z app memory 280 MB
+10:35:19Z app memory 281 MB
+10:36:19Z app memory 263 MB
+10:37:20Z app memory 264 MB
+10:38:20Z app memory 282 MB
+10:39:20Z app memory 283 MB
+** TEST SUCCEEDED **
+MEASURED endurance iPhone 17 Pro: Session total: 150 hands, -710 chips., Dec 30 at 2:40:09 AM in 1598 seconds
+Test Case '-[CheckdownUITests.CheckdownUITests testEndurance]' passed (1602.174 seconds).

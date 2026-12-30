@@ -1,0 +1,75 @@
+name: Checkdown
+options:
+  bundleIdPrefix: com.zacharysturman
+  deploymentTarget:
+    iOS: "18.0"
+    macOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: MF8J7AY2X3
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    GENERATE_INFOPLIST_FILE: YES
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    INFOPLIST_KEY_CFBundleDisplayName: Checkdown
+    INFOPLIST_KEY_NSHumanReadableCopyright: ""
+    # Slumbot uses ordinary HTTPS only, which is exempt from export paperwork.
+    INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+packages:
+  CheckdownCore:
+    path: Packages/CheckdownCore
+
+targets:
+  Checkdown:
+    type: application
+    platform: iOS
+    sources: [Apps/iOS, Apps/Shared]
+    dependencies: [{ package: CheckdownCore }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zacharysturman.checkdown
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.card-games
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+
+  CheckdownMac:
+    type: application
+    platform: macOS
+    sources: [Apps/Mac, Apps/Shared]
+    dependencies: [{ package: CheckdownCore }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zacharysturman.checkdown.mac
+        PRODUCT_NAME: Checkdown for Mac
+        INFOPLIST_KEY_CFBundleDisplayName: Checkdown for Mac
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.card-games
+        INFOPLIST_KEY_NSScreenCaptureUsageDescription: Checkdown reads the iPhone Mirroring window to see the poker table.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_HARDENED_RUNTIME: YES
+        # Clicking in another app's window is not possible from the App Sandbox.
+        ENABLE_APP_SANDBOX: NO
+
+  CheckdownUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Apps/UITests]
+    dependencies: [{ target: Checkdown }]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zacharysturman.checkdown.uitests
+
+schemes:
+  Checkdown:
+    build: { targets: { Checkdown: all, CheckdownUITests: [test] } }
+    # No automatic pictures or recordings: on a real iPhone they could show someone's private screen.
+    test: { targets: [CheckdownUITests], captureScreenshotsAutomatically: false }
+    archive: { config: Release }
+  CheckdownMac:
+    build: { targets: { CheckdownMac: all } }
+    archive: { config: Release }

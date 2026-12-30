@@ -1,0 +1,518 @@
+Checkdown report
+Created: 2026-12-30T10:21:55Z
+App: core tests
+System: macOS
+
+Table: Slumbot
+Status: Finished 150 hands, which is your limit.
+Hands: 150
+Chips won or lost: 7750
+Actions: 500
+Reconnected: 0
+Actions not accepted: 0
+Actions changed by safety checks: 0
+Screens it could not read: 0
+
+Limits: 150 hands, 60 minutes, loss off, win off, largest bet off
+
+Activity (newest last)
+2026-12-30T10:19:13Z  [decision]  About 58% to win, and calling needs 36%.
+2026-12-30T10:19:14Z  [action]  Call 100
+2026-12-30T10:19:14Z  [decision]  About 68% to win, so it bets.
+2026-12-30T10:19:15Z  [action]  Raise to 250
+2026-12-30T10:19:15Z  [result]  Won 200. Slumbot had 9♥ 4♠.
+2026-12-30T10:19:15Z  [table]  New hand: K♦ K♣.
+2026-12-30T10:19:15Z  [decision]  About 82% to win, so it raises.
+2026-12-30T10:19:16Z  [action]  Raise to 250
+2026-12-30T10:19:16Z  [decision]  About 82% to win, so it raises.
+2026-12-30T10:19:17Z  [action]  Raise to 1750
+2026-12-30T10:19:17Z  [result]  Won 750. Slumbot had 8♠ 6♠.
+2026-12-30T10:19:17Z  [table]  New hand: Q♠ 4♠.
+2026-12-30T10:19:17Z  [decision]  About 53% to win, and calling needs 36%.
+2026-12-30T10:19:18Z  [action]  Call 100
+2026-12-30T10:19:18Z  [decision]  About 42% to win and checking is free.
+2026-12-30T10:19:19Z  [action]  Check
+2026-12-30T10:19:19Z  [decision]  About 42% to win, and calling needs 36%.
+2026-12-30T10:19:19Z  [action]  Call 200
+2026-12-30T10:19:19Z  [decision]  About 41% to win and checking is free.
+2026-12-30T10:19:20Z  [action]  Check
+2026-12-30T10:19:20Z  [decision]  About 47% to win and checking is free.
+2026-12-30T10:19:21Z  [action]  Check
+2026-12-30T10:19:21Z  [result]  Won 400. Slumbot had 8♥ 6♠.
+2026-12-30T10:19:21Z  [table]  New hand: A♠ 6♥.
+2026-12-30T10:19:21Z  [decision]  About 59% to win, and calling needs 36%.
+2026-12-30T10:19:22Z  [action]  Call 50
+2026-12-30T10:19:22Z  [decision]  About 82% to win, so it bets.
+2026-12-30T10:19:22Z  [action]  Raise to 150
+2026-12-30T10:19:22Z  [decision]  About 86% to win, so it bets.
+2026-12-30T10:19:23Z  [action]  Raise to 350
+2026-12-30T10:19:23Z  [decision]  About 81% to win, so it bets.
+2026-12-30T10:19:24Z  [action]  Raise to 800
+2026-12-30T10:19:24Z  [decision]  About 81% to win, and calling needs 30%.
+2026-12-30T10:19:24Z  [action]  Call 1000
+2026-12-30T10:19:24Z  [result]  Lost 2400. Slumbot had 10♣ 4♣.
+2026-12-30T10:19:25Z  [table]  New hand: K♣ 9♣.
+2026-12-30T10:19:25Z  [decision]  About 59% to win, and calling needs 36%.
+2026-12-30T10:19:26Z  [action]  Call 100
+2026-12-30T10:19:26Z  [decision]  About 42% to win and checking is free.
+2026-12-30T10:19:26Z  [action]  Check
+2026-12-30T10:19:26Z  [decision]  About 42% to win, and calling needs 36%.
+2026-12-30T10:19:27Z  [action]  Call 200
+2026-12-30T10:19:27Z  [decision]  About 43% to win and checking is free.
+2026-12-30T10:19:28Z  [action]  Check
+2026-12-30T10:19:28Z  [decision]  About 85% to win, so it bets.
+2026-12-30T10:19:28Z  [action]  Raise to 550
+2026-12-30T10:19:28Z  [result]  Won 400. Slumbot had 8♥ 7♠.
+2026-12-30T10:19:29Z  [table]  New hand: 7♦ 3♠.
+2026-12-30T10:19:29Z  [decision]  About 36% to win, and calling needs 36%.
+2026-12-30T10:19:30Z  [action]  Call 50
+2026-12-30T10:19:30Z  [decision]  About 36% to win, but calling needs 47%.
+2026-12-30T10:19:30Z  [action]  Fold
+2026-12-30T10:19:30Z  [result]  Lost 100. Slumbot had K♣ 8♦.
+2026-12-30T10:19:31Z  [table]  New hand: 10♠ 5♥.
+2026-12-30T10:19:31Z  [decision]  About 45% to win, and calling needs 36%.
+2026-12-30T10:19:32Z  [action]  Call 100
+2026-12-30T10:19:32Z  [decision]  About 60% to win and checking is free.
+2026-12-30T10:19:32Z  [action]  Check
+2026-12-30T10:19:32Z  [decision]  About 56% to win and checking is free.
+2026-12-30T10:19:33Z  [action]  Check
+2026-12-30T10:19:33Z  [decision]  About 56% to win, and calling needs 36%.
+2026-12-30T10:19:34Z  [action]  Call 200
+2026-12-30T10:19:34Z  [decision]  About 58% to win and checking is free.
+2026-12-30T10:19:34Z  [action]  Check
+2026-12-30T10:19:34Z  [result]  Lost 400. Slumbot had K♥ 7♠.
+2026-12-30T10:19:35Z  [table]  New hand: 5♥ 5♣.
+2026-12-30T10:19:35Z  [decision]  About 63% to win, and calling needs 36%.
+2026-12-30T10:19:35Z  [action]  Call 50
+2026-12-30T10:19:35Z  [decision]  About 50% to win and checking is free.
+2026-12-30T10:19:36Z  [action]  Check
+2026-12-30T10:19:36Z  [decision]  About 52% to win, and calling needs 36%.
+2026-12-30T10:19:37Z  [action]  Call 100
+2026-12-30T10:19:37Z  [decision]  About 41% to win and checking is free.
+2026-12-30T10:19:38Z  [action]  Check
+2026-12-30T10:19:38Z  [result]  Lost 200. Slumbot had A♠ 10♦.
+2026-12-30T10:19:38Z  [table]  New hand: Q♠ 7♠.
+2026-12-30T10:19:38Z  [decision]  About 55% to win, and calling needs 36%.
+2026-12-30T10:19:39Z  [action]  Call 100
+2026-12-30T10:19:39Z  [decision]  About 75% to win, so it bets.
+2026-12-30T10:19:39Z  [action]  Raise to 250
+2026-12-30T10:19:39Z  [decision]  About 68% to win, so it bets.
+2026-12-30T10:19:40Z  [action]  Raise to 600
+2026-12-30T10:19:40Z  [result]  Won 450. Slumbot had 3♣ 2♣.
+2026-12-30T10:19:41Z  [table]  New hand: A♠ Q♠.
+2026-12-30T10:19:41Z  [decision]  About 66% to win, and calling needs 36%.
+2026-12-30T10:19:41Z  [action]  Call 50
+2026-12-30T10:19:42Z  [decision]  About 66% to win, and calling needs 47%.
+2026-12-30T10:19:42Z  [action]  Call 200
+2026-12-30T10:19:42Z  [decision]  About 58% to win and checking is free.
+2026-12-30T10:19:43Z  [action]  Check
+2026-12-30T10:19:43Z  [decision]  About 81% to win, so it raises.
+2026-12-30T10:19:43Z  [action]  Raise to 1100
+2026-12-30T10:19:43Z  [decision]  About 89% to win, so it bets.
+2026-12-30T10:19:44Z  [action]  Raise to 1850
+2026-12-30T10:19:44Z  [result]  Split the pot. Slumbot had A♥ Q♥.
+2026-12-30T10:19:45Z  [table]  New hand: J♦ 4♣.
+2026-12-30T10:19:45Z  [decision]  About 47% to win, and calling needs 36%.
+2026-12-30T10:19:45Z  [action]  Call 100
+2026-12-30T10:19:45Z  [decision]  About 34% to win and checking is free.
+2026-12-30T10:19:46Z  [action]  Check
+2026-12-30T10:19:46Z  [decision]  About 24% to win and checking is free.
+2026-12-30T10:19:47Z  [action]  Check
+2026-12-30T10:19:47Z  [decision]  About 24% to win and checking is free.
+2026-12-30T10:19:47Z  [action]  Check
+2026-12-30T10:19:47Z  [result]  Lost 200. Slumbot had 2♥ 2♦.
+2026-12-30T10:19:48Z  [table]  New hand: Q♥ 7♣.
+2026-12-30T10:19:48Z  [decision]  About 52% to win, and calling needs 36%.
+2026-12-30T10:19:49Z  [action]  Call 50
+2026-12-30T10:19:49Z  [decision]  About 52% to win, and calling needs 47%.
+2026-12-30T10:19:49Z  [action]  Call 200
+2026-12-30T10:19:49Z  [decision]  About 40% to win, and calling needs 36%.
+2026-12-30T10:19:50Z  [action]  Call 300
+2026-12-30T10:19:50Z  [decision]  About 31% to win and checking is free.
+2026-12-30T10:19:50Z  [action]  Check
+2026-12-30T10:19:50Z  [decision]  About 42% to win and checking is free.
+2026-12-30T10:19:51Z  [action]  Check
+2026-12-30T10:19:51Z  [result]  Split the pot. Slumbot had 10♣ 9♣.
+2026-12-30T10:19:52Z  [table]  New hand: 5♦ 3♠.
+2026-12-30T10:19:52Z  [decision]  About 37% to win, and calling needs 36%.
+2026-12-30T10:19:52Z  [action]  Call 100
+2026-12-30T10:19:53Z  [decision]  About 25% to win and checking is free.
+2026-12-30T10:19:53Z  [action]  Check
+2026-12-30T10:19:53Z  [decision]  About 25% to win, but calling needs 36%.
+2026-12-30T10:19:54Z  [action]  Fold
+2026-12-30T10:19:54Z  [result]  Lost 200. Slumbot had K♣ 8♥.
+2026-12-30T10:19:54Z  [table]  New hand: A♥ 4♦.
+2026-12-30T10:19:54Z  [decision]  About 59% to win, and calling needs 36%.
+2026-12-30T10:19:55Z  [action]  Call 50
+2026-12-30T10:19:55Z  [decision]  About 82% to win, so it bets.
+2026-12-30T10:19:56Z  [action]  Raise to 150
+2026-12-30T10:19:56Z  [result]  Won 100. Slumbot had 3♣ 2♦.
+2026-12-30T10:19:56Z  [table]  New hand: 6♠ 5♥.
+2026-12-30T10:19:56Z  [decision]  About 41% to win, and calling needs 36%.
+2026-12-30T10:19:57Z  [action]  Call 100
+2026-12-30T10:19:57Z  [decision]  About 64% to win and checking is free.
+2026-12-30T10:19:58Z  [action]  Check
+2026-12-30T10:19:58Z  [decision]  About 61% to win and checking is free.
+2026-12-30T10:19:58Z  [action]  Check
+2026-12-30T10:19:58Z  [decision]  About 55% to win and checking is free.
+2026-12-30T10:19:59Z  [action]  Check
+2026-12-30T10:19:59Z  [result]  Won 200. Slumbot had 10♦ 3♣.
+2026-12-30T10:20:00Z  [table]  New hand: 9♥ 8♣.
+2026-12-30T10:20:00Z  [decision]  About 50% to win, and calling needs 36%.
+2026-12-30T10:20:00Z  [action]  Call 50
+2026-12-30T10:20:00Z  [decision]  About 50% to win, and calling needs 47%.
+2026-12-30T10:20:01Z  [action]  Call 200
+2026-12-30T10:20:01Z  [decision]  About 72% to win, and calling needs 36%.
+2026-12-30T10:20:01Z  [action]  Call 300
+2026-12-30T10:20:01Z  [decision]  About 65% to win and checking is free.
+2026-12-30T10:20:02Z  [action]  Check
+2026-12-30T10:20:02Z  [decision]  About 71% to win, and calling needs 36%.
+2026-12-30T10:20:03Z  [action]  Call 600
+2026-12-30T10:20:03Z  [result]  Lost 1200. Slumbot had Q♦ Q♣.
+2026-12-30T10:20:03Z  [table]  New hand: 6♦ 3♠.
+2026-12-30T10:20:03Z  [decision]  About 36% to win, and calling needs 36%.
+2026-12-30T10:20:04Z  [action]  Call 100
+2026-12-30T10:20:04Z  [decision]  About 21% to win and checking is free.
+2026-12-30T10:20:05Z  [action]  Check
+2026-12-30T10:20:05Z  [decision]  About 21% to win, but calling needs 36%.
+2026-12-30T10:20:05Z  [action]  Fold
+2026-12-30T10:20:05Z  [result]  Lost 200. Slumbot had 6♥ 4♦.
+2026-12-30T10:20:06Z  [table]  New hand: J♣ 2♦.
+2026-12-30T10:20:06Z  [decision]  About 43% to win, and calling needs 36%.
+2026-12-30T10:20:07Z  [action]  Call 50
+2026-12-30T10:20:07Z  [decision]  About 43% to win, but calling needs 47%.
+2026-12-30T10:20:07Z  [action]  Fold
+2026-12-30T10:20:07Z  [result]  Lost 100. Slumbot had K♦ 6♥.
+2026-12-30T10:20:08Z  [table]  New hand: K♣ 4♦.
+2026-12-30T10:20:08Z  [decision]  About 52% to win, and calling needs 36%.
+2026-12-30T10:20:08Z  [action]  Call 100
+2026-12-30T10:20:08Z  [decision]  About 43% to win and checking is free.
+2026-12-30T10:20:09Z  [action]  Check
+2026-12-30T10:20:09Z  [decision]  About 29% to win and checking is free.
+2026-12-30T10:20:10Z  [action]  Check
+2026-12-30T10:20:10Z  [decision]  About 34% to win and checking is free.
+2026-12-30T10:20:10Z  [action]  Check
+2026-12-30T10:20:10Z  [decision]  About 34% to win, but calling needs 36%.
+2026-12-30T10:20:11Z  [action]  Fold
+2026-12-30T10:20:11Z  [result]  Lost 200. Slumbot had Q♣ 2♥.
+2026-12-30T10:20:12Z  [table]  New hand: 5♦ 5♣.
+2026-12-30T10:20:12Z  [decision]  About 60% to win, and calling needs 36%.
+2026-12-30T10:20:12Z  [action]  Call 50
+2026-12-30T10:20:12Z  [decision]  About 58% to win and checking is free.
+2026-12-30T10:20:13Z  [action]  Check
+2026-12-30T10:20:13Z  [decision]  About 52% to win and checking is free.
+2026-12-30T10:20:14Z  [action]  Check
+2026-12-30T10:20:14Z  [decision]  About 42% to win and checking is free.
+2026-12-30T10:20:14Z  [action]  Check
+2026-12-30T10:20:14Z  [result]  Won 100. Slumbot had 9♠ 6♦.
+2026-12-30T10:20:15Z  [table]  New hand: 6♥ 4♣.
+2026-12-30T10:20:15Z  [decision]  About 36% to win, and calling needs 36%.
+2026-12-30T10:20:16Z  [action]  Call 100
+2026-12-30T10:20:16Z  [decision]  About 33% to win and checking is free.
+2026-12-30T10:20:16Z  [action]  Check
+2026-12-30T10:20:16Z  [decision]  About 17% to win and checking is free.
+2026-12-30T10:20:17Z  [action]  Check
+2026-12-30T10:20:17Z  [decision]  About 17% to win, but calling needs 36%.
+2026-12-30T10:20:17Z  [action]  Fold
+2026-12-30T10:20:17Z  [result]  Lost 200. Slumbot had 9♠ 3♠.
+2026-12-30T10:20:18Z  [table]  New hand: K♥ 3♥.
+2026-12-30T10:20:18Z  [decision]  About 52% to win, and calling needs 36%.
+2026-12-30T10:20:19Z  [action]  Call 50
+2026-12-30T10:20:19Z  [decision]  About 52% to win, and calling needs 47%.
+2026-12-30T10:20:20Z  [action]  Call 200
+2026-12-30T10:20:20Z  [decision]  About 41% to win, and calling needs 36%.
+2026-12-30T10:20:20Z  [action]  Call 300
+2026-12-30T10:20:20Z  [decision]  About 42% to win, but calling needs 47%.
+2026-12-30T10:20:21Z  [action]  Fold
+2026-12-30T10:20:21Z  [result]  Lost 600. Slumbot had 5♠ 5♥.
+2026-12-30T10:20:21Z  [table]  New hand: J♥ 10♣.
+2026-12-30T10:20:22Z  [decision]  About 56% to win, and calling needs 36%.
+2026-12-30T10:20:22Z  [action]  Call 100
+2026-12-30T10:20:22Z  [decision]  About 26% to win and checking is free.
+2026-12-30T10:20:23Z  [action]  Check
+2026-12-30T10:20:23Z  [decision]  About 26% to win, but calling needs 36%.
+2026-12-30T10:20:23Z  [action]  Fold
+2026-12-30T10:20:23Z  [result]  Lost 200. Slumbot had J♠ 4♣.
+2026-12-30T10:20:24Z  [table]  New hand: A♠ 6♥.
+2026-12-30T10:20:24Z  [decision]  About 59% to win, and calling needs 36%.
+2026-12-30T10:20:25Z  [action]  Call 50
+2026-12-30T10:20:25Z  [decision]  About 59% to win, and calling needs 47%.
+2026-12-30T10:20:25Z  [action]  Call 200
+2026-12-30T10:20:25Z  [decision]  About 93% to win, so it raises.
+2026-12-30T10:20:26Z  [action]  Raise to 1100
+2026-12-30T10:20:26Z  [result]  Won 600. Slumbot had 10♥ 9♥.
+2026-12-30T10:20:27Z  [result]  Won 50. Slumbot had 9♠ 2♥.
+2026-12-30T10:20:27Z  [table]  New hand: 4♦ 4♣.
+2026-12-30T10:20:27Z  [decision]  About 57% to win, and calling needs 36%.
+2026-12-30T10:20:28Z  [action]  Call 50
+2026-12-30T10:20:28Z  [decision]  About 53% to win and checking is free.
+2026-12-30T10:20:28Z  [action]  Check
+2026-12-30T10:20:28Z  [decision]  About 47% to win and checking is free.
+2026-12-30T10:20:29Z  [action]  Check
+2026-12-30T10:20:29Z  [decision]  About 60% to win, and calling needs 36%.
+2026-12-30T10:20:30Z  [action]  Call 100
+2026-12-30T10:20:30Z  [result]  Lost 200. Slumbot had 6♣ 3♥.
+2026-12-30T10:20:30Z  [table]  New hand: J♦ 10♣.
+2026-12-30T10:20:30Z  [decision]  About 57% to win, and calling needs 36%.
+2026-12-30T10:20:31Z  [action]  Call 100
+2026-12-30T10:20:31Z  [decision]  About 92% to win, so it bets.
+2026-12-30T10:20:32Z  [action]  Raise to 250
+2026-12-30T10:20:32Z  [result]  Won 200. Slumbot had A♥ 3♥.
+2026-12-30T10:20:32Z  [table]  New hand: K♠ 8♣.
+2026-12-30T10:20:32Z  [decision]  About 56% to win, and calling needs 36%.
+2026-12-30T10:20:33Z  [action]  Call 50
+2026-12-30T10:20:33Z  [decision]  About 50% to win and checking is free.
+2026-12-30T10:20:34Z  [action]  Check
+2026-12-30T10:20:34Z  [decision]  About 38% to win and checking is free.
+2026-12-30T10:20:34Z  [action]  Check
+2026-12-30T10:20:34Z  [decision]  About 30% to win and checking is free.
+2026-12-30T10:20:35Z  [action]  Check
+2026-12-30T10:20:35Z  [result]  Won 100. Slumbot had K♥ 2♦.
+2026-12-30T10:20:36Z  [table]  New hand: 4♠ 2♦.
+2026-12-30T10:20:36Z  [decision]  About 32% to win, but calling needs 36%.
+2026-12-30T10:20:36Z  [action]  Fold
+2026-12-30T10:20:36Z  [result]  Lost 100. Slumbot had J♣ 6♠.
+2026-12-30T10:20:37Z  [table]  New hand: 9♥ 4♥.
+2026-12-30T10:20:37Z  [decision]  About 43% to win, and calling needs 36%.
+2026-12-30T10:20:37Z  [action]  Call 50
+2026-12-30T10:20:37Z  [decision]  About 72% to win, so it bets.
+2026-12-30T10:20:38Z  [action]  Raise to 150
+2026-12-30T10:20:38Z  [decision]  About 69% to win, so it bets.
+2026-12-30T10:20:39Z  [action]  Raise to 350
+2026-12-30T10:20:39Z  [result]  Won 250. Slumbot had 6♠ 3♣.
+2026-12-30T10:20:39Z  [table]  New hand: K♦ 6♦.
+2026-12-30T10:20:39Z  [decision]  About 59% to win, and calling needs 36%.
+2026-12-30T10:20:40Z  [action]  Call 100
+2026-12-30T10:20:40Z  [decision]  About 64% to win and checking is free.
+2026-12-30T10:20:41Z  [action]  Check
+2026-12-30T10:20:41Z  [decision]  About 73% to win, so it bets.
+2026-12-30T10:20:41Z  [action]  Raise to 250
+2026-12-30T10:20:41Z  [result]  Won 200. Slumbot had 9♥ 6♥.
+2026-12-30T10:20:42Z  [table]  New hand: 6♦ 5♠.
+2026-12-30T10:20:42Z  [decision]  About 39% to win, and calling needs 36%.
+2026-12-30T10:20:43Z  [action]  Call 50
+2026-12-30T10:20:43Z  [decision]  About 20% to win and checking is free.
+2026-12-30T10:20:43Z  [action]  Check
+2026-12-30T10:20:43Z  [decision]  About 12% to win, but calling needs 36%.
+2026-12-30T10:20:44Z  [action]  Fold
+2026-12-30T10:20:44Z  [result]  Lost 100. Slumbot had 7♥ 5♣.
+2026-12-30T10:20:45Z  [table]  New hand: K♦ 9♦.
+2026-12-30T10:20:45Z  [decision]  About 61% to win, and calling needs 36%.
+2026-12-30T10:20:45Z  [action]  Call 100
+2026-12-30T10:20:45Z  [decision]  About 98% to win, so it bets.
+2026-12-30T10:20:46Z  [action]  Raise to 250
+2026-12-30T10:20:46Z  [decision]  About 94% to win, so it bets.
+2026-12-30T10:20:46Z  [action]  Raise to 600
+2026-12-30T10:20:47Z  [decision]  About 97% to win, so it bets.
+2026-12-30T10:20:47Z  [action]  Raise to 1400
+2026-12-30T10:20:47Z  [result]  Won 2450. Slumbot had A♥ 10♠.
+2026-12-30T10:20:48Z  [table]  New hand: K♦ 6♥.
+2026-12-30T10:20:48Z  [decision]  About 52% to win, and calling needs 36%.
+2026-12-30T10:20:48Z  [action]  Call 50
+2026-12-30T10:20:48Z  [decision]  About 47% to win and checking is free.
+2026-12-30T10:20:49Z  [action]  Check
+2026-12-30T10:20:49Z  [decision]  About 45% to win and checking is free.
+2026-12-30T10:20:50Z  [action]  Check
+2026-12-30T10:20:50Z  [decision]  About 45% to win and checking is free.
+2026-12-30T10:20:50Z  [action]  Check
+2026-12-30T10:20:50Z  [result]  Won 100. Slumbot had 3♦ 2♣.
+2026-12-30T10:20:51Z  [table]  New hand: K♠ K♣.
+2026-12-30T10:20:51Z  [decision]  About 84% to win, so it raises.
+2026-12-30T10:20:52Z  [action]  Raise to 450
+2026-12-30T10:20:52Z  [decision]  About 86% to win, so it bets.
+2026-12-30T10:20:52Z  [action]  Raise to 600
+2026-12-30T10:20:52Z  [result]  Won 450. Slumbot had 6♣ 4♣.
+2026-12-30T10:20:53Z  [table]  New hand: K♣ Q♠.
+2026-12-30T10:20:53Z  [decision]  About 62% to win, and calling needs 36%.
+2026-12-30T10:20:54Z  [action]  Call 50
+2026-12-30T10:20:54Z  [decision]  About 58% to win and checking is free.
+2026-12-30T10:20:54Z  [action]  Check
+2026-12-30T10:20:54Z  [decision]  About 51% to win and checking is free.
+2026-12-30T10:20:55Z  [action]  Check
+2026-12-30T10:20:55Z  [decision]  About 53% to win and checking is free.
+2026-12-30T10:20:56Z  [action]  Check
+2026-12-30T10:20:56Z  [result]  Won 100. Slumbot had 5♣ 2♦.
+2026-12-30T10:20:56Z  [table]  New hand: 8♣ 4♠.
+2026-12-30T10:20:56Z  [decision]  About 38% to win, and calling needs 36%.
+2026-12-30T10:20:57Z  [action]  Call 100
+2026-12-30T10:20:57Z  [decision]  About 63% to win and checking is free.
+2026-12-30T10:20:58Z  [action]  Check
+2026-12-30T10:20:58Z  [decision]  About 51% to win and checking is free.
+2026-12-30T10:20:58Z  [action]  Check
+2026-12-30T10:20:58Z  [decision]  About 49% to win and checking is free.
+2026-12-30T10:20:59Z  [action]  Check
+2026-12-30T10:20:59Z  [decision]  About 49% to win, and calling needs 36%.
+2026-12-30T10:21:00Z  [action]  Call 200
+2026-12-30T10:21:00Z  [result]  Lost 400. Slumbot had J♠ 4♣.
+2026-12-30T10:21:00Z  [table]  New hand: Q♥ 7♣.
+2026-12-30T10:21:00Z  [decision]  About 52% to win, and calling needs 36%.
+2026-12-30T10:21:01Z  [action]  Call 50
+2026-12-30T10:21:01Z  [decision]  About 35% to win and checking is free.
+2026-12-30T10:21:01Z  [action]  Check
+2026-12-30T10:21:01Z  [decision]  About 59% to win and checking is free.
+2026-12-30T10:21:02Z  [action]  Check
+2026-12-30T10:21:02Z  [decision]  About 93% to win, so it bets.
+2026-12-30T10:21:03Z  [action]  Raise to 150
+2026-12-30T10:21:03Z  [result]  Won 100. Slumbot had J♥ 3♥.
+2026-12-30T10:21:03Z  [table]  New hand: 6♣ 5♠.
+2026-12-30T10:21:03Z  [decision]  About 40% to win, and calling needs 36%.
+2026-12-30T10:21:04Z  [action]  Call 100
+2026-12-30T10:21:04Z  [decision]  About 24% to win and checking is free.
+2026-12-30T10:21:05Z  [action]  Check
+2026-12-30T10:21:05Z  [decision]  About 24% to win, but calling needs 36%.
+2026-12-30T10:21:05Z  [action]  Fold
+2026-12-30T10:21:05Z  [result]  Lost 200. Slumbot had J♠ 4♥.
+2026-12-30T10:21:06Z  [table]  New hand: A♣ Q♠.
+2026-12-30T10:21:06Z  [decision]  About 68% to win, and calling needs 36%.
+2026-12-30T10:21:07Z  [action]  Call 50
+2026-12-30T10:21:07Z  [decision]  About 50% to win and checking is free.
+2026-12-30T10:21:07Z  [action]  Check
+2026-12-30T10:21:07Z  [decision]  About 42% to win and checking is free.
+2026-12-30T10:21:08Z  [action]  Check
+2026-12-30T10:21:08Z  [decision]  About 28% to win and checking is free.
+2026-12-30T10:21:09Z  [action]  Check
+2026-12-30T10:21:09Z  [result]  Lost 100. Slumbot had 5♦ 3♣.
+2026-12-30T10:21:09Z  [table]  New hand: 5♥ 2♠.
+2026-12-30T10:21:09Z  [decision]  About 35% to win, but calling needs 36%.
+2026-12-30T10:21:10Z  [action]  Fold
+2026-12-30T10:21:10Z  [result]  Lost 100. Slumbot had K♥ 6♦.
+2026-12-30T10:21:10Z  [table]  New hand: 9♠ 2♦.
+2026-12-30T10:21:10Z  [decision]  About 39% to win, and calling needs 36%.
+2026-12-30T10:21:11Z  [action]  Call 50
+2026-12-30T10:21:11Z  [decision]  About 30% to win and checking is free.
+2026-12-30T10:21:12Z  [action]  Check
+2026-12-30T10:21:12Z  [decision]  About 27% to win, but calling needs 36%.
+2026-12-30T10:21:12Z  [action]  Fold
+2026-12-30T10:21:12Z  [result]  Lost 100. Slumbot had J♥ 10♠.
+2026-12-30T10:21:13Z  [table]  New hand: 8♦ 5♦.
+2026-12-30T10:21:13Z  [decision]  About 45% to win, and calling needs 36%.
+2026-12-30T10:21:14Z  [action]  Call 100
+2026-12-30T10:21:14Z  [decision]  About 31% to win and checking is free.
+2026-12-30T10:21:14Z  [action]  Check
+2026-12-30T10:21:14Z  [decision]  About 61% to win and checking is free.
+2026-12-30T10:21:15Z  [action]  Check
+2026-12-30T10:21:15Z  [decision]  About 61% to win, and calling needs 36%.
+2026-12-30T10:21:16Z  [action]  Call 200
+2026-12-30T10:21:16Z  [decision]  About 60% to win and checking is free.
+2026-12-30T10:21:16Z  [action]  Check
+2026-12-30T10:21:16Z  [decision]  About 60% to win, and calling needs 47%.
+2026-12-30T10:21:17Z  [action]  Call 800
+2026-12-30T10:21:17Z  [result]  Won 1200. Slumbot had 9♠ 3♠.
+2026-12-30T10:21:18Z  [table]  New hand: 10♥ 2♥.
+2026-12-30T10:21:18Z  [decision]  About 45% to win, and calling needs 36%.
+2026-12-30T10:21:18Z  [action]  Call 50
+2026-12-30T10:21:18Z  [decision]  About 36% to win and checking is free.
+2026-12-30T10:21:19Z  [action]  Check
+2026-12-30T10:21:19Z  [decision]  About 23% to win, but calling needs 36%.
+2026-12-30T10:21:20Z  [action]  Fold
+2026-12-30T10:21:20Z  [result]  Lost 100. Slumbot had Q♠ 6♦.
+2026-12-30T10:21:20Z  [table]  New hand: 3♣ 2♣.
+2026-12-30T10:21:20Z  [decision]  About 37% to win, and calling needs 36%.
+2026-12-30T10:21:21Z  [action]  Call 100
+2026-12-30T10:21:21Z  [decision]  About 84% to win, so it bets.
+2026-12-30T10:21:21Z  [action]  Raise to 250
+2026-12-30T10:21:21Z  [result]  Won 200. Slumbot had K♥ 8♣.
+2026-12-30T10:21:22Z  [table]  New hand: 4♥ 3♣.
+2026-12-30T10:21:22Z  [decision]  About 33% to win, but calling needs 36%.
+2026-12-30T10:21:23Z  [action]  Fold
+2026-12-30T10:21:23Z  [result]  Lost 50. Slumbot had 9♥ 7♠.
+2026-12-30T10:21:24Z  [table]  New hand: Q♥ 9♥.
+2026-12-30T10:21:24Z  [decision]  About 60% to win, and calling needs 36%.
+2026-12-30T10:21:24Z  [action]  Call 100
+2026-12-30T10:21:24Z  [decision]  About 57% to win and checking is free.
+2026-12-30T10:21:25Z  [action]  Check
+2026-12-30T10:21:25Z  [decision]  About 61% to win and checking is free.
+2026-12-30T10:21:26Z  [action]  Check
+2026-12-30T10:21:26Z  [decision]  About 66% to win, so it bets.
+2026-12-30T10:21:26Z  [action]  Raise to 250
+2026-12-30T10:21:26Z  [decision]  About 66% to win, and calling needs 44%.
+2026-12-30T10:21:27Z  [action]  Call 750
+2026-12-30T10:21:27Z  [result]  Lost 1200. Slumbot had 8♥ 2♥.
+2026-12-30T10:21:28Z  [table]  New hand: J♦ 9♥.
+2026-12-30T10:21:28Z  [decision]  About 52% to win, and calling needs 36%.
+2026-12-30T10:21:28Z  [action]  Call 50
+2026-12-30T10:21:28Z  [decision]  About 49% to win and checking is free.
+2026-12-30T10:21:29Z  [action]  Check
+2026-12-30T10:21:29Z  [decision]  About 36% to win and checking is free.
+2026-12-30T10:21:30Z  [action]  Check
+2026-12-30T10:21:30Z  [decision]  About 18% to win, but calling needs 36%.
+2026-12-30T10:21:30Z  [action]  Fold
+2026-12-30T10:21:30Z  [result]  Lost 100. Slumbot had J♠ 3♥.
+2026-12-30T10:21:31Z  [table]  New hand: A♣ 10♣.
+2026-12-30T10:21:31Z  [decision]  About 63% to win, and calling needs 36%.
+2026-12-30T10:21:31Z  [action]  Call 100
+2026-12-30T10:21:31Z  [decision]  About 50% to win and checking is free.
+2026-12-30T10:21:32Z  [action]  Check
+2026-12-30T10:21:32Z  [decision]  About 50% to win, and calling needs 36%.
+2026-12-30T10:21:33Z  [action]  Call 200
+2026-12-30T10:21:33Z  [decision]  About 47% to win and checking is free.
+2026-12-30T10:21:33Z  [action]  Check
+2026-12-30T10:21:33Z  [decision]  About 44% to win and checking is free.
+2026-12-30T10:21:34Z  [action]  Check
+2026-12-30T10:21:34Z  [decision]  About 44% to win, but calling needs 47%.
+2026-12-30T10:21:35Z  [action]  Fold
+2026-12-30T10:21:35Z  [result]  Lost 400. Slumbot had K♦ 7♣.
+2026-12-30T10:21:35Z  [table]  New hand: 6♣ 5♠.
+2026-12-30T10:21:35Z  [decision]  About 40% to win, and calling needs 36%.
+2026-12-30T10:21:36Z  [action]  Call 50
+2026-12-30T10:21:36Z  [decision]  About 40% to win, but calling needs 47%.
+2026-12-30T10:21:37Z  [action]  Fold
+2026-12-30T10:21:37Z  [result]  Lost 100. Slumbot had K♣ 7♦.
+2026-12-30T10:21:37Z  [result]  Won 50. Slumbot had 8♦ 3♣.
+2026-12-30T10:21:38Z  [table]  New hand: Q♣ 9♣.
+2026-12-30T10:21:38Z  [decision]  About 56% to win, and calling needs 36%.
+2026-12-30T10:21:38Z  [action]  Call 50
+2026-12-30T10:21:39Z  [decision]  About 56% to win, and calling needs 47%.
+2026-12-30T10:21:39Z  [action]  Call 200
+2026-12-30T10:21:39Z  [decision]  About 44% to win and checking is free.
+2026-12-30T10:21:40Z  [action]  Check
+2026-12-30T10:21:40Z  [decision]  About 43% to win and checking is free.
+2026-12-30T10:21:40Z  [action]  Check
+2026-12-30T10:21:40Z  [decision]  About 38% to win, and calling needs 36%.
+2026-12-30T10:21:41Z  [action]  Call 300
+2026-12-30T10:21:41Z  [result]  Lost 600. Slumbot had K♥ 9♦.
+2026-12-30T10:21:42Z  [table]  New hand: 7♦ 4♠.
+2026-12-30T10:21:42Z  [decision]  About 38% to win, and calling needs 36%.
+2026-12-30T10:21:42Z  [action]  Call 100
+2026-12-30T10:21:42Z  [decision]  About 98% to win, so it bets.
+2026-12-30T10:21:43Z  [action]  Raise to 250
+2026-12-30T10:21:43Z  [decision]  About 98% to win, so it raises.
+2026-12-30T10:21:44Z  [action]  Raise to 2600
+2026-12-30T10:21:44Z  [decision]  About 98% to win, so it bets.
+2026-12-30T10:21:44Z  [action]  Raise to 3700
+2026-12-30T10:21:44Z  [decision]  About 98% to win, so it bets.
+2026-12-30T10:21:45Z  [action]  Raise to 8600
+2026-12-30T10:21:45Z  [result]  Won 15100. Slumbot had Q♥ 9♥.
+2026-12-30T10:21:46Z  [table]  New hand: A♠ J♥.
+2026-12-30T10:21:46Z  [decision]  About 61% to win, and calling needs 36%.
+2026-12-30T10:21:46Z  [action]  Call 50
+2026-12-30T10:21:46Z  [decision]  About 61% to win, and calling needs 47%.
+2026-12-30T10:21:47Z  [action]  Call 200
+2026-12-30T10:21:47Z  [decision]  About 84% to win, so it bets.
+2026-12-30T10:21:48Z  [action]  Raise to 400
+2026-12-30T10:21:48Z  [decision]  About 81% to win, so it bets.
+2026-12-30T10:21:48Z  [action]  Raise to 900
+2026-12-30T10:21:48Z  [decision]  About 81% to win, and calling needs 39%.
+2026-12-30T10:21:49Z  [action]  Call 2000
+2026-12-30T10:21:49Z  [decision]  About 87% to win, and calling needs 47%.
+2026-12-30T10:21:50Z  [action]  Call 7200
+2026-12-30T10:21:50Z  [result]  Lost 10800. Slumbot had Q♠ 10♥.
+2026-12-30T10:21:50Z  [result]  Won 50. Slumbot had 9♦ 2♥.
+2026-12-30T10:21:51Z  [table]  New hand: 6♦ 5♦.
+2026-12-30T10:21:51Z  [decision]  About 43% to win, and calling needs 36%.
+2026-12-30T10:21:51Z  [action]  Call 50
+2026-12-30T10:21:51Z  [decision]  About 43% to win, but calling needs 47%.
+2026-12-30T10:21:52Z  [action]  Fold
+2026-12-30T10:21:52Z  [result]  Lost 100. Slumbot had A♠ A♥.
+2026-12-30T10:21:53Z  [table]  New hand: 6♥ 3♣.
+2026-12-30T10:21:53Z  [decision]  About 35% to win, but calling needs 36%.
+2026-12-30T10:21:53Z  [action]  Fold
+2026-12-30T10:21:53Z  [result]  Lost 100. Slumbot had Q♥ 5♦.
+2026-12-30T10:21:54Z  [table]  New hand: 7♣ 6♥.
+2026-12-30T10:21:54Z  [decision]  About 43% to win, and calling needs 36%.
+2026-12-30T10:21:55Z  [action]  Call 50
+2026-12-30T10:21:55Z  [decision]  About 43% to win, but calling needs 47%.
+2026-12-30T10:21:55Z  [action]  Fold
+2026-12-30T10:21:55Z  [result]  Lost 100. Slumbot had 9♦ 9♣.
+2026-12-30T10:21:55Z  [session]  Finished 150 hands, which is your limit.
+2026-12-30T10:21:55Z  [session]  Session total: 150 hands, +7750 chips.

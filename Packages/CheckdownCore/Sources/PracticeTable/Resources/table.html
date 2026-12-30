@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Practice Table</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d3b2e; color: #fff;
+    font: 600 16px/1.2 -apple-system, system-ui, sans-serif; font-variant-numeric: tabular-nums; -webkit-text-size-adjust: 100%; }
+  /* One layout, scaled as a whole by fit(), so nothing can overlap on a small screen. */
+  main { position: absolute; top: 0; transform-origin: 0 0; padding: 10px 14px 12px; display: flex; flex-direction: column; gap: 8px; }
+  header { display: flex; justify-content: space-between; align-items: baseline; font-size: 15px; }
+  header h1 { margin: 0; font-size: 15px; letter-spacing: .06em; }
+  .info { display: flex; justify-content: space-between; font-size: 15px; color: #d5e8df; }
+  .players { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+  .player { width: calc(33.33% - 6px); height: 90px; padding: 6px 4px; border-radius: 12px; background: #0a2c23; border: 2px solid transparent; text-align: center; }
+  .player.acting { border-color: #f2c14e; }
+  .player.folded { background: #0c3429; }
+  .player .chips { margin-top: 2px; }
+  .player .row { display: flex; justify-content: center; align-items: center; gap: 4px; height: 36px; color: #f2d58c; font-size: 15px; white-space: nowrap; }
+  .player.folded .row { color: #d5e8df; }
+  .middle { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; min-height: 0; }
+  .pot { font-size: 22px; font-weight: 700; }
+  .board { display: flex; justify-content: center; gap: 7px; width: 100%; }
+  .card { position: relative; background: #fff; border-radius: 9%/6.5%; aspect-ratio: 5/7; color: #15181c; flex: none; }
+  .card.red { color: #cf1f2e; }
+  .card b { position: absolute; left: 8%; top: 5%; font-weight: 700; line-height: 1; letter-spacing: -.06em; }
+  .card svg { position: absolute; right: 8%; bottom: 6%; width: 50%; height: auto; fill: currentColor; }
+  .board .card { width: 65px; } .board .card b { font-size: 34px; } .slot { width: 65px; aspect-ratio: 5/7; border-radius: 6px; border: 2px dashed #2f6b58; }
+  .mine { display: flex; justify-content: center; align-items: center; gap: 14px; }
+  .mine .cards { display: flex; gap: 8px; min-height: 126px; }
+  .mine .card { width: 90px; } .mine .card b { font-size: 47px; }
+  .row .card { width: 24px; } .row .card b { font-size: 12.5px; }
+  .mine .facts { font-size: 17px; line-height: 1.5; min-width: 112px; }
+  .status { text-align: center; font-size: 17px; min-height: 21px; }
+  .status.turn { color: #f2c14e; }
+  .sizes, .actions { display: flex; gap: 8px; }
+  .sizes { min-height: 48px; } .actions { min-height: 56px; }
+  button { flex: 1; border: 0; border-radius: 12px; font: inherit; color: #fff; background: #1e5f4b; min-height: 48px; padding: 0 2px; white-space: nowrap; }
+  .sizes button { font-size: 15px; } .actions button { font-size: 17px; min-height: 56px; }
+  .actions .fold { background: #7d2730; } .actions .raise, .actions .next { background: #f2c14e; color: #1b1503; }
+  button.chosen { outline: 3px solid #f2c14e; outline-offset: -3px; }
+  button:active { filter: brightness(.85); }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>PRACTICE TABLE</h1><span>PLAY MONEY</span></header>
+  <div class="info"><span id="hand"></span><span id="blinds"></span></div>
+  <section class="players" id="players" aria-label="Opponents"></section>
+  <section class="middle"><div class="pot" id="pot"></div><div class="board" id="board" aria-label="Shared cards"></div></section>
+  <section class="mine" aria-label="You"><div class="cards" id="cards"></div>
+    <div class="facts"><div>Your cards</div><div id="chips"></div><div id="bet"></div></div></section>
+  <div class="status" id="status" role="status"></div>
+  <div class="sizes" id="sizes" aria-label="Raise size"></div>
+  <div class="actions" id="actions"></div>
+</main>
+<script>
+"use strict";
+const SUITS = {
+  h: ["red", "hearts", "M50 90C20 64 6 48 6 30 6 16 17 7 29 7c9 0 17 5 21 13C54 12 62 7 71 7c12 0 23 9 23 23 0 18-14 34-44 60Z"],
+  d: ["red", "diamonds", "M50 4 86 50 50 96 14 50Z"],
+  c: ["black", "clubs", "M50 5a21 21 0 0 1 17 33 21 21 0 1 1-11 33c1 10 4 17 11 23H33c7-6 10-13 11-23a21 21 0 1 1-11-33A21 21 0 0 1 50 5Z"],
+  s: ["black", "spades", "M50 5c8 16 42 32 42 54 0 12-9 20-20 20-7 0-13-3-16-9 1 11 4 18 11 24H33c7-6 10-13 11-24-3 6-9 9-16 9-11 0-20-8-20-20C8 37 42 21 50 5Z"]
+};
+const $ = (id) => document.getElementById(id);
+const text = (tag, className, value) => { const node = document.createElement(tag); node.className = className; node.textContent = value; return node; };
+function card(code) {
+  const [color, name, path] = SUITS[code[1]];
+  const node = document.createElement("div");
+  const rank = code[0] === "T" ? "10" : code[0];
+  node.className = "card " + color;
+  node.setAttribute("role", "img");
+  node.setAttribute("aria-label", rank + " of " + name);
+  node.append(text("b", "", rank));
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 100 100");
+  const shape = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  shape.setAttribute("d", path); svg.append(shape); node.append(svg);
+  return node;
+}
+let raiseTo = null, state = null;
+function send(action, amount) {
+  if (!state || state.sent) return;
+  state.sent = true;
+  $("actions").replaceChildren(); $("sizes").replaceChildren();
+  window.webkit.messageHandlers.table.postMessage({ action, amount: amount ?? 0, step: state.step });
+}
+function button(label, className, press) {
+  const node = text("button", className, label);
+  node.type = "button"; node.addEventListener("click", press);
+  return node;
+}
+function drawButtons() {
+  const turn = state.turn, actions = [], sizes = [];
+  if (turn) {
+    actions.push(button("Fold", "fold", () => send("fold")));
+    actions.push(turn.toCall > 0 ? button("Call " + turn.toCall, "call", () => send("call")) : button("Check", "check", () => send("check")));
+    if (turn.sizes.length) {
+      if (raiseTo === null) raiseTo = turn.sizes[0].amount;
+      for (const size of turn.sizes) {
+        const node = button(size.label + " " + size.amount, size.amount === raiseTo ? "chosen" : "", () => { raiseTo = size.amount; drawButtons(); });
+        sizes.push(node);
+      }
+      actions.push(button("Raise to " + raiseTo, "raise", () => send("raise", raiseTo)));
+    }
+  } else if (state.canContinue) actions.push(button("Next hand", "next", () => send("next")));
+  $("actions").replaceChildren(...actions); $("sizes").replaceChildren(...sizes);
+}
+function fit() {
+  const main = document.querySelector("main"), rows = state && state.players.length > 3 ? 2 : 1;
+  const scale = Math.min(innerWidth / 402, innerHeight / (rows === 2 ? 690 : 592), 1.5);
+  const width = Math.min(innerWidth / scale, 480);
+  main.style.width = width + "px"; main.style.height = innerHeight / scale + "px";
+  main.style.left = (innerWidth - width * scale) / 2 + "px"; main.style.transform = "scale(" + scale + ")";
+}
+addEventListener("resize", fit);
+window.render = (next) => {
+  state = next; raiseTo = null; fit();
+  $("hand").textContent = "Hand " + next.hand;
+  $("blinds").textContent = "Blinds " + next.smallBlind + "/" + next.bigBlind;
+  $("pot").textContent = "Pot " + next.pot;
+  $("chips").textContent = "Chips " + next.chips;
+  $("bet").textContent = "Bet " + next.bet;
+  $("status").textContent = next.status; $("status").className = "status" + (next.turn ? " turn" : "");
+  $("board").replaceChildren(...[0, 1, 2, 3, 4].map((i) => next.board[i] ? card(next.board[i]) : text("div", "slot", "")));
+  $("cards").replaceChildren(...next.cards.map(card));
+  $("players").replaceChildren(...next.players.map((player) => {
+    const node = text("div", "player" + (player.folded ? " folded" : "") + (player.acting ? " acting" : ""), "");
+    const row = text("div", "row", "");
+    row.append(text("span", "last", player.folded ? "Folded" : player.last || "In hand"), ...player.cards.map(card));
+    node.append(text("div", "name", player.name + (player.dealer ? " (D)" : "")), text("div", "chips", "Chips " + player.chips), row);
+    return node;
+  }));
+  drawButtons();
+};
+</script>
+</body>
+</html>

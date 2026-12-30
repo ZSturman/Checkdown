@@ -1,0 +1,9 @@
+(version 1)
+;; Confines the third-party OpenPoker test server. It can read and write only its own
+;; folder and cannot see the rest of the home folder (keys, documents, other projects).
+(allow default)
+(deny file-read* file-write* (subpath (param "HOME_DIR")))
+(allow file-read-metadata (subpath (param "HOME_DIR")))
+(allow file-read* file-write* (subpath (param "EXTERNAL_DIR")))
+(deny file-write* (subpath "/opt/homebrew") (subpath "/usr/local") (subpath "/Applications") (subpath "/Library"))
+(deny process-exec (literal "/usr/bin/security") (literal "/usr/bin/osascript") (literal "/usr/bin/open"))

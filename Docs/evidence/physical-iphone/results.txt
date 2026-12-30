@@ -1,0 +1,28 @@
+UI tests on a real iPhone 16 Pro Max, iOS 27.3.1, development build, 2026-12-30 from about 03:00 local time
+The owner was using the iPhone during the run. Pictures and recordings of the two failed tests were deleted because they could show private screens.
+
+Test Case '-[CheckdownUITests.CheckdownUITests testAccessibility]' passed (5.938 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testEndurance]' skipped (0.048 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testHelpAndManualTable]' passed (12.402 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testPracticeSessionReachesItsLimit]' passed (36.758 seconds).
+MEASURED iPhone iOS 27.3.1: Screen reading check: 100 of 100 correct, 0 unreadable, 0 wrong, 259 ms each., Dec 30 at 3:02:46 AM
+Test Case '-[CheckdownUITests.CheckdownUITests testReadingAccuracy]' passed (87.605 seconds).
+Apps/UITests/CheckdownUITests.swift:113: error: -[CheckdownUITests.CheckdownUITests testSessionContinuesAfterLeavingTheApp] : Failed to get matching snapshots: Not authorized for performing UI testing actions.
+Test Case '-[CheckdownUITests.CheckdownUITests testSessionContinuesAfterLeavingTheApp]' failed (29.617 seconds).
+Apps/UITests/CheckdownUITests.swift:127: error: -[CheckdownUITests.CheckdownUITests testSlumbotSession] : XCTAssertTrue failed
+Test Case '-[CheckdownUITests.CheckdownUITests testSlumbotSession]' failed (608.651 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testStopNowEndsTheSessionAtOnce]' passed (9.635 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testWelcomeAndReadingCheck]' passed (17.699 seconds).
+
+Second run, 2026-12-30 from 15:25 local time, iPhone not in use, same app code
+testAccessibility did not run: "Lost connection to testmanagerd" while the app was opening. It passed in the first run.
+
+Test Case '-[CheckdownUITests.CheckdownUITests testEndurance]' skipped (0.015 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testHelpAndManualTable]' passed (12.349 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testPracticeSessionReachesItsLimit]' passed (36.554 seconds).
+MEASURED iPhone iOS 27.3.1: Screen reading check: 100 of 100 correct, 0 unreadable, 0 wrong, 261 ms each., Dec 30 at 3:28:40 PM
+Test Case '-[CheckdownUITests.CheckdownUITests testReadingAccuracy]' passed (86.933 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testSessionContinuesAfterLeavingTheApp]' passed (58.704 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testSlumbotSession]' passed (19.496 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testStopNowEndsTheSessionAtOnce]' passed (10.196 seconds).
+Test Case '-[CheckdownUITests.CheckdownUITests testWelcomeAndReadingCheck]' passed (15.246 seconds).

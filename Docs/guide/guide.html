@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkdown: Getting Started</title>
+<style>
+  :root { --ink: #17221d; --soft: #55655d; --paper: #fbfcfa; --panel: #eef4f0; --line: #d3dfd8; --felt: #14805c; --stop: #c62f2a; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e9f1ec; --soft: #a5b5ac; --paper: #101613; --panel: #19221e; --line: #2c3933; --felt: #4cc497; --stop: #ff7a72; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 -apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 80px; }
+  h1 { font-size: 40px; line-height: 1.15; margin: 0 0 10px; } h2 { font-size: 27px; line-height: 1.25; margin: 56px 0 12px; } h3 { font-size: 20px; margin: 30px 0 6px; }
+  p { margin: 0 0 14px; } .lead { color: var(--soft); font-size: 20px; }
+  ol, ul { padding-left: 26px; } li { margin: 8px 0; } a { color: var(--felt); }
+  nav { background: var(--panel); border-radius: 14px; padding: 14px 20px; margin: 26px 0; } nav a { display: block; padding: 5px 0; }
+  .shots { display: flex; gap: 18px; flex-wrap: wrap; margin: 18px 0 6px; } figure { margin: 0; flex: 1 1 200px; max-width: 250px; }
+  figure img { width: 100%; display: block; border-radius: 22px; border: 1px solid var(--line); } figcaption { color: var(--soft); font-size: 15px; margin-top: 8px; }
+  .note { background: var(--panel); border-radius: 14px; padding: 14px 18px; margin: 18px 0; } .stop { color: var(--stop); font-weight: 700; }
+  details { border-top: 1px solid var(--line); padding: 12px 0; } details:last-of-type { border-bottom: 1px solid var(--line); }
+  summary { font-weight: 600; cursor: pointer; } details ol { margin-bottom: 4px; }
+  @media print { details { break-inside: avoid; } figure { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<main>
+<h1>Getting started with Checkdown</h1>
+<p class="lead">Checkdown plays poker by itself, with play money, at tables where automated players are allowed. Setup takes about five minutes.</p>
+<div class="note"><b>This project has stopped.</b> There is no TestFlight invitation to accept, so the iPhone installation steps below cannot be followed. The Mac app can be downloaded from <a href="https://github.com/ZSturman/Checkdown/releases/latest">GitHub</a>. Playing on an iPhone through the Mac was never tested.</div>
+<nav aria-label="Contents">
+  <a href="#need">What you need</a><a href="#install">Install it</a><a href="#first">Open it the first time</a><a href="#play">Start and stop a session</a>
+  <a href="#mac">Optional: let your Mac play on your iPhone</a><a href="#problems">Fix a problem</a><a href="#update">Update it</a><a href="#limits">Good to know</a>
+</nav>
+
+<h2 id="need">What you need</h2>
+<ul>
+  <li>An iPhone or iPad with iOS 18 or later. To check, open <b>Settings</b>, then <b>General</b>, then <b>About</b>.</li>
+  <li>Your invitation: an email from TestFlight, or a link from the person who sent you this guide.</li>
+  <li>The internet, for installing the app and for playing at Slumbot. The Practice Table works without it.</li>
+</ul>
+<p>You do not need a computer.</p>
+
+<h2 id="install">Install it</h2>
+<ol>
+  <li>On your iPhone, install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight from the App Store</a>. It is Apple's free app for trying new apps.</li>
+  <li>Open your invitation on the same iPhone and tap <b>View in TestFlight</b> or <b>Start Testing</b>.</li>
+  <li>Tap <b>Accept</b>, then <b>Install</b>.</li>
+  <li>Tap <b>Open</b>.</li>
+</ol>
+
+<h2 id="first">Open it the first time</h2>
+<div class="shots">
+  <figure><img src="1-welcome.jpg" alt="The welcome screen with a green Continue button"><figcaption>1. Read the welcome page and tap <b>Continue</b>.</figcaption></figure>
+  <figure><img src="2-permission.jpg" alt="The page listing where Checkdown may play"><figcaption>2. See where it may play. Tap <b>Continue</b>.</figcaption></figure>
+  <figure><img src="3-reading-check.jpg" alt="The screen reading check with the message All 12 tables were read correctly"><figcaption>3. Watch the check. When it says the tables were read correctly, tap <b>Finish</b>.</figcaption></figure>
+</div>
+
+<h2 id="play">Start and stop a session</h2>
+<div class="shots">
+  <figure><img src="4-play.jpg" alt="The Play page with a list of tables and a Start button"><figcaption>Choose a table and tap <b>Start</b>.</figcaption></figure>
+  <figure><img src="practice-playing.jpg" alt="A session in progress with a red Stop Now button"><figcaption>It plays by itself. The gray line says why it chose each action.</figcaption></figure>
+  <figure><img src="practice-summary.jpg" alt="The summary after a session"><figcaption>The summary shows what happened. Tap <b>Done</b>.</figcaption></figure>
+</div>
+<h3>To start</h3>
+<ol>
+  <li>Open Checkdown and stay on the <b>Play</b> tab.</li>
+  <li>Choose a table. <b>Practice Table</b> is the best place to begin.</li>
+  <li>If you like, scroll down and set when to stop: a number of hands, a time, or an amount of chips.</li>
+  <li>Tap <b>Start</b>. Keep Checkdown open. The screen stays on by itself.</li>
+</ol>
+<h3>To stop</h3>
+<ul>
+  <li>Tap the red <span class="stop">Stop Now</span> button. Nothing more is tapped or sent.</li>
+  <li>Or tap <b>Stop after hand</b> to finish the current hand first.</li>
+  <li>It also stops by itself when it reaches one of your limits.</li>
+</ul>
+
+<h2 id="mac">Optional: let your Mac play on your iPhone</h2>
+<p>Skip this unless someone asked you to try it. Here the Mac looks at your real iPhone screen and taps the Practice Table for you.</p>
+<div class="note">You need a Mac with macOS 15 or later that has Apple silicon or a T2 chip, and both devices signed in to the same Apple Account. Apple does not offer iPhone Mirroring in the European Union.</div>
+<ol>
+  <li>Get the file <b>Checkdown-for-Mac</b> from the person who sent you this guide. Double-click it, then drag <b>Checkdown for Mac</b> into your <b>Applications</b> folder.</li>
+  <li>Open it. If your Mac asks whether you are sure, click <b>Open</b>.</li>
+  <li>Choose <b>Practice Table on your iPhone</b>. The <b>Setup</b> list shows four steps.</li>
+  <li>Next to <b>Allow Screen Recording</b>, click <b>Allow</b>. Your Mac opens System Settings. Turn on the switch next to Checkdown for Mac. If your Mac asks to quit and reopen Checkdown, agree.</li>
+  <li>Do the same for <b>Allow Accessibility</b>.</li>
+  <li>Lock your iPhone and put it next to your Mac. Click <b>Open</b> next to <b>Open iPhone Mirroring</b> and follow what it says.</li>
+  <li>In the iPhone window on your Mac, open Checkdown and click <b>Play it yourself</b>.</li>
+  <li>Go back to Checkdown for Mac and click <b>Start</b>. The pointer moves by itself while it plays.</li>
+</ol>
+<p>To stop, press the <b>Escape</b> key, click <span class="stop">Stop Now</span>, or pick up your iPhone and unlock it.</p>
+
+<h2 id="problems">Fix a problem</h2>
+<details><summary>“The connection was lost and could not be restored”</summary><ol>
+  <li>Only Slumbot needs the internet. Check that a web page opens in Safari.</li><li>Wait a few minutes and start again. Slumbot is a free research website and is sometimes busy.</li><li>Use the Practice Table, which always works.</li></ol></details>
+<details><summary>“Checkdown could not read the table”</summary><ol>
+  <li>Nothing was tapped. Checkdown waits when it is unsure.</li><li>Close anything that covers the table and start again.</li><li>Open <b>Help</b> and tap <b>Check screen reading</b>.</li></ol></details>
+<details><summary>It says “Paused”</summary><ol>
+  <li>Checkdown plays only while it is on the screen. This is a rule for all iPhone apps.</li><li>Open Checkdown again. The session carries on.</li></ol></details>
+<details><summary>TestFlight says the app has expired</summary><ol>
+  <li>Test versions work for 90 days. Open TestFlight and tap <b>Update</b>.</li><li>If there is no update, ask the person who invited you for a new version.</li></ol></details>
+<details><summary>On the Mac: a permission is switched on but Setup does not say “Ready”</summary><ol>
+  <li>Quit Checkdown for Mac and open it again.</li><li>If that does not help, open System Settings, then Privacy &amp; Security, and switch the permission off and on again.</li></ol></details>
+<details><summary>On the Mac: “Another window is covering the iPhone”</summary><ol>
+  <li>Move other windows away from the iPhone window, then start again.</li></ol></details>
+<details><summary>Something else is wrong</summary><ol>
+  <li>Open <b>Activity</b> and tap the share button at the top.</li><li>Send the report to the person who invited you. It lists what happened and holds no personal details. You can read it before sending.</li></ol></details>
+
+<h2 id="update">Update it</h2>
+<p><b>iPhone:</b> open TestFlight and tap <b>Update</b> next to Checkdown. To update by itself, tap Checkdown in TestFlight and turn on <b>Automatic Updates</b>.</p>
+<p><b>Mac:</b> get the new file, drag the new app into <b>Applications</b>, and choose <b>Replace</b>. Your settings are kept.</p>
+
+<h2 id="limits">Good to know</h2>
+<ul>
+  <li>All chips are play money. They cannot be bought, sold or cashed out.</li>
+  <li>It plays only at the tables in its list. It cannot play in other poker apps, and most of them forbid automated players.</li>
+  <li>It is a simple player. Expect it to lose to Slumbot, a strong computer opponent, over time.</li>
+  <li>It must stay open on the screen while it plays.</li>
+  <li>There is no account, no advertising and no tracking. When you play at Slumbot, your actions in the game go to slumbot.com.</li>
+</ul>
+</main>
+</body>
+</html>
