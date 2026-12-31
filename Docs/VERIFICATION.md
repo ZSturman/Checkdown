@@ -29,7 +29,7 @@
 - It runs on Apple silicon and has an Intel version, which was not tried. It asks for no special entitlements.
 - It opened and showed the Play screen.
 
-The source was tested from a fresh copy of the repository. The first try failed because the test scripts expected a `build` folder. That is fixed, and the 56 core tests then passed. No app code changed after version 1.0.
+The source was tested from a fresh copy of the repository. The first try failed because the test scripts expected a `build` folder. That is fixed, and the 56 core tests then passed. All 8 iPhone UI tests passed in an iPhone 17 Pro Max simulator. Its reading check got 99 of 100 tables right, refused one as unreadable and misread none. No app code changed after version 1.0.
 
 ## Real iPhone
 
