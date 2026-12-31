@@ -7,4 +7,4 @@ Checkdown collects no personal information. It has no accounts, advertising, ana
 - **Reports:** a report leaves your device only when you share it.
 - **Screen reading:** the iPhone app reads only its own table. The Mac app reads only the iPhone Mirroring window, during a session. Pictures are used in memory and never saved or sent.
 
-Questions: contact the person who invited you to test.
+Questions: open an issue on [GitHub](https://github.com/ZSturman/Checkdown/issues). Issues are public.

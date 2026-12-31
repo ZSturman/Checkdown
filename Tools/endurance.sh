@@ -2,6 +2,7 @@
 # Plays a long session in a simulator and records the app's memory once a minute in Docs/evidence/endurance-simulator.txt
 # Usage: Tools/endurance.sh <hands>
 cd "$(dirname "$0")/.." || exit 1
+mkdir -p build
 out=Docs/evidence/endurance-simulator.txt
 echo "Endurance run in a simulator (iPhone 17 Pro), $1 hands, started $(date -u +%FT%TZ)" > "$out"
 TEST_RUNNER_ENDURANCE_HANDS="$1" Tools/test-ios.sh Endurance "platform=iOS Simulator,name=iPhone 17 Pro" -only-testing:CheckdownUITests/CheckdownUITests/testEndurance > build/endurance-result.txt &

@@ -6,7 +6,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 archive=build/Checkdown.xcarchive; log=build/release-ios.log
 xcodegen generate --quiet
-rm -rf "$archive" build/export-ios; mkdir -p release
+rm -rf "$archive" build/export-ios; mkdir -p build release
 echo "Building…"
 xcodebuild archive -project Checkdown.xcodeproj -scheme Checkdown -destination "generic/platform=iOS" -derivedDataPath build/DerivedData-ios \
   -archivePath "$archive" -allowProvisioningUpdates > "$log" 2>&1 || { grep -E "error:" "$log"; exit 1; }

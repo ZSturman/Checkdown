@@ -1,6 +1,6 @@
 # Progress log
 
-**Stopped on 30 December 2026.** The reasons are in the [README](../README.md).
+**Complete.** Development ended on 30 December 2026. Items marked "not done" will stay that way. The reasons are in the [README](../README.md).
 
 ## Tasks
 
@@ -11,7 +11,7 @@
 | Slumbot connector | done | 150 live hands |
 | Practice Table and screen reading | done | No misreads in 1,030 pictures, 200 of them on a real iPhone |
 | iPhone app | done | All 8 tests pass in the simulator. All 8 have passed on a real iPhone, across two runs |
-| Mac app for iPhone Mirroring | built | Never yet played through a real mirrored iPhone |
+| Mac app for iPhone Mirroring | built | Never played through a real mirrored iPhone |
 | Notarized Mac download | done | `release/Checkdown-for-Mac-1.0.zip` |
 | Guide and documents | done | `release/Checkdown-Guide.html` |
 | Physical iPhone tests | done | See VERIFICATION.md |

@@ -4,7 +4,6 @@
 
 - An iPhone app cannot see or control other apps. Checkdown for iPhone plays only inside itself or through a service's bot interface.
 - It plays only while it is open on the screen. Leaving the app pauses the session.
-- TestFlight builds stop working after 90 days.
 - iPhone Mirroring is not offered in the European Union. It needs a Mac with macOS 15 or later, the same Apple Account on both devices, and a locked iPhone nearby.
 - Clicking in the iPhone Mirroring window from another app works through ordinary macOS permissions, but Apple does not document it as a supported use. An update could break it.
 

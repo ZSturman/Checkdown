@@ -9,13 +9,27 @@
 | Core tests | 56 of 56 pass. 2 more run only on request: the live Slumbot test (passed separately, below) and a tool that rebuilds card artwork | Mac |
 | iPhone UI tests | 8 of 8 pass | **Simulator**, iPhone 17 Pro |
 | Small iPhone and iPad | 3 of 3 and 5 of 5 pass | **Simulators**, iPhone SE (3rd gen), iPad Pro 13-inch |
-| Live play at Slumbot | 150 hands, 500 actions, no errors | Mac, real service |
+| Live play at Slumbot | 150 hands, 500 actions, no errors | Mac, real service, from an automated test |
+| Practice Table on a Mac | 12 hands, 23 actions, none rejected | Mac, from an automated test |
 | Long session | 150 hands, 27 minutes, no errors | **Simulator** |
 | Mac app accepted by Gatekeeper | Yes, notarized | Mac |
+| Public Mac download | Opens and passes the checks below | Mac, 31 December 2026 |
+| A full session inside the Mac app | **Not recorded** | |
 | App installs on a real iPhone | Yes | **Real** iPhone 16 Pro Max |
 | iPhone UI tests on a real iPhone | **All 8 have passed, across two runs** | **Real** iPhone 16 Pro Max, iOS 27.3.1 |
 | Mac plays through iPhone Mirroring | **Not tested** | Needs two permissions and the iPhone |
 | TestFlight upload | **Not done** | The project stopped first |
+
+## Closing check of the public release
+
+31 December 2026, on the ZIP downloaded from GitHub, not a local build.
+
+- The checksum matches the release: `e639471b59f516c1812316c6648ec86c519f338dfe6c1e679b79dc7ba66b3e0d`.
+- The signature is valid, the notarization ticket is attached, and Gatekeeper accepts it with the download flag set.
+- It runs on Apple silicon and has an Intel version, which was not tried. It asks for no special entitlements.
+- It opened and showed the Play screen.
+
+The source was tested from a fresh copy of the repository. The first try failed because the test scripts expected a `build` folder. That is fixed, and the 56 core tests then passed. No app code changed after version 1.0.
 
 ## Real iPhone
 
@@ -80,7 +94,7 @@ No other app or service has been tested, and none is claimed to work.
 - Slumbot log, last 500 entries: `Docs/evidence/slumbot-live-mac.txt`
 - Long session with memory use (463 MB at the start, 283 MB at the end): `Docs/evidence/endurance-simulator.txt`
 - Real iPhone results and pictures: `Docs/evidence/physical-iphone/`
-- Full simulator UI test results: `build/Simulator.xcresult`
+- The full simulator test results were kept only on the development Mac
 
 ## Never run
 

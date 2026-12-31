@@ -1,5 +1,7 @@
 # Feasibility report and architecture decision
 
+> **Outcome:** the experiment ended on 30 December 2026. The TestFlight release described here was never made, so the iPhone app is source code only. The Mac app is a public download.
+
 Checked 30 December 2026 against the linked pages. "Verified here" means it was tried in this project;
 everything else is what the cited page states.
 

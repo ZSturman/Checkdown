@@ -2,6 +2,7 @@
 # Runs the iPhone UI tests. Usage: Tools/test-ios.sh <name> "<xcodebuild destination>" [extra xcodebuild arguments]
 # Example: Tools/test-ios.sh Simulator "platform=iOS Simulator,name=iPhone 17 Pro"
 cd "$(dirname "$0")/.." || exit 1
+mkdir -p build
 case "$2" in *id=0*) # A real device
   [ "${PHONE_IS_FREE:-}" = 1 ] || { echo "This takes over a real iPhone for about 5 minutes. Ask its owner first, then run again with PHONE_IS_FREE=1."; exit 2; };;
 esac
