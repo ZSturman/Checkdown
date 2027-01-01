@@ -26,10 +26,10 @@
 
 - The checksum matches the release: `e639471b59f516c1812316c6648ec86c519f338dfe6c1e679b79dc7ba66b3e0d`.
 - The signature is valid, the notarization ticket is attached, and Gatekeeper accepts it with the download flag set.
-- It runs on Apple silicon and has an Intel version, which was not tried. It asks for no special entitlements.
+- It opens on Apple silicon. The Intel version opens through Rosetta, and was not tried on an Intel Mac. It asks for no special entitlements.
 - It opened and showed the Play screen.
 
-The source was tested from a fresh copy of the repository. The first try failed because the test scripts expected a `build` folder. That is fixed, and the 56 core tests then passed. All 8 iPhone UI tests passed in an iPhone 17 Pro Max simulator. Its reading check got 99 of 100 tables right, refused one as unreadable and misread none. No app code changed after version 1.0.
+The source was tested from a fresh copy of the repository. The first try failed because the test scripts expected a `build` folder. That is fixed, and the 56 core tests then passed. All 8 iPhone UI tests passed in an iPhone 17 Pro Max simulator. Its reading check got 99 of 100 tables right, refused one as unreadable and misread none. No app code changed after version 1.0. Release 1.0.1 adds the license and these corrections to the source, and carries the same Mac app, version 1.0.
 
 ## Real iPhone
 
